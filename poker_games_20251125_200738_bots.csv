@@ -1,0 +1,5 @@
+bot_id,strategy_name,total_games,wins,win_rate,total_profit,avg_profit_per_game,roi,fold_count,call_count,raise_count,fold_pct,call_pct,raise_pct
+0,GTO Bluff Frequency,1000,423,42.30,2851869.4583333335,2851.87,5.70,0,1835,2006,0.00,47.77,52.23
+1,GTO Defense Frequency,1000,178,17.80,-753505.625,-753.51,-1.51,469,1621,665,17.02,58.84,24.14
+2,GTO Pot Odds,1000,151,15.10,-1264277.2916666667,-1264.28,-2.53,467,2416,171,15.29,79.11,5.60
+3,GTO Mixed Strategy,1000,248,24.80,-834086.5416666667,-834.09,-1.67,224,2007,1002,6.93,62.08,30.99
